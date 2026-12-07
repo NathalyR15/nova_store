@@ -8,7 +8,7 @@ Consume la API publica https://dummyjson.com/products.
 - Detalle del producto seleccionado.
 - Diseño adaptable a computadora y móvil 
 
-## Decisiones de diseñi
+## Decisiones de diseño
 Interfaz ordenada y organizada donde lo principal son las imagenes de los productos, con fondo #F4F6F8 para las tarjetas blancas. 
 El color primario #174B5B se usa en la barra del buscador y el acento #E8A23D se reserva para el precio y el foco del buscador. El texto usa #263238 sobre fondos claros para un buen contraste. 
 La cuadricula se ajusta al ancho (2 columnas para el formato móvil, y mas en el escritorio) y el detalle pasa de dos columnas a una sola. 
